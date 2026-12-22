@@ -227,3 +227,9 @@ human review
 AI should operate through explicit engineering models and validation rather than
 silently editing opaque documents.
 
+## Long-term ecosystem opportunity
+
+Optional hosted services and supplier/data marketplaces are strategic hypotheses
+for widening access to professional engineering. See [strategy.md](strategy.md).
+They do not authorize a new milestone or implementation; standalone user value,
+validated demand, data rights and trustworthy selection must precede investment.
