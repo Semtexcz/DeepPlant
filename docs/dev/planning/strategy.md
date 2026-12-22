@@ -122,10 +122,93 @@ them.
 | 6 | **Standards-based interoperability** (e.g. DEXPI) | Protects the user's data and eases exchange | Directional; only a narrow subset exists |
 | 7 | **AI-assisted engineering over the same model** | Potential future leverage | Long-term direction, not MVP |
 
-Deliberately **not** differentiators: being a full CAD replacement, a process
+For the first MVP, deliberately **not** differentiators: being a full CAD replacement, a process
 simulator, a COMOS/AVEVA replacement, or a cloud collaboration platform. DeepPlant
 complements rather than replaces existing engineering tools
 ([VISION.md](../../../VISION.md)).
+
+## Market entry and accessibility
+
+**Strategic choice:** prioritize independent engineers and small teams that
+cannot justify the cost or integration overhead of enterprise suites. Do not
+make adoption by large EPC organizations a prerequisite for success.
+
+**Hypotheses:** spreadsheets, manual document synchronization, custom scripts
+and disconnected low-cost tools are the first alternatives to beat. Licence
+cost, specialist configuration skills and integration effort may constrain
+small firms more than large firms. Test these claims rather than assuming
+all incumbent products or customers have the same economics.
+
+The value proposition is affordable professional capability, not merely a
+cheaper clone of an incumbent. Preserve local ownership, open formats,
+programmability and interoperability. Measure total workflow cost, time,
+rework and engineering quality rather than licence price alone.
+
+## Business model hypotheses
+
+- Keep the useful local core available without mandatory subscription,
+  account or cloud dependency, under the existing AGPL-3.0-only policy.
+- Test optional paid hosted computation, collaboration, storage and AI
+  services only when users demonstrate demand.
+- Explore paid support, integrations and independently validated data/models.
+- Explore a supplier marketplace for machine-readable equipment models,
+  selection data and requests for quotation. Potential revenue includes
+  supplier services or transaction fees; pricing remains undecided.
+- Preserve commercial-use rights and the existing
+  [licensing policy](../../../COMMERCIAL-LICENSING.md). No licence change,
+  paid offering or infrastructure commitment is authorized here.
+
+## Marketplace and ecosystem hypotheses
+
+A future workflow could connect process requirements to supplier equipment
+selection, compare eligible products, generate requests for quotation and
+import selected equipment data back into the project with provenance.
+Candidate data includes performance curves, operating envelopes, materials,
+certificates, geometry, prices and lead times where suppliers provide them.
+
+Engineers gain less manual work; suppliers gain qualified demand earlier in
+design. More useful data may attract engineers and vice versa. A related
+ecosystem could support thermophysical datasets and calculation extensions.
+
+Start with a useful standalone workflow; test supplier participation manually
+before building a marketplace. Require explicit data rights, versioning,
+provenance, units, validity ranges and review. Technical suitability must not
+be distorted by commercial payments; disclose sponsorship separately.
+Protect confidential project data and distinguish supplier claims from
+independently verified engineering evidence.
+
+## Product discovery plan
+
+Proposed first round (not completed research): interview 5–10 independent
+engineers and small engineering teams about a recent real project, then
+interview 3–5 equipment suppliers about selection data and quotation workflows.
+Ask for examples only with permission and without confidential information.
+
+Engineer interview prompts:
+
+- Walk through the last project from design basis to issued deliverables.
+- Which tools did you use, what did they cost, and what did you avoid buying?
+- Where did you re-enter data, lose context or require a specialist?
+- How did you select equipment and obtain vendor data?
+- What would make you trust or reject an alternative workflow?
+- Which task would you try with a prototype, and what would you pay for
+  optional services if it worked?
+
+Supplier prompts: how are selection data maintained, what can be licensed
+for reuse, how are qualified enquiries handled, and what would justify
+participation?
+
+Record anonymized observations, counterexamples, current alternatives,
+frequency, impact, switching barriers and willingness to pilot separately
+from interpretation. No interviews or market-size estimates are claimed yet.
+
+Proposed evidence gates: repeated concrete pain across independent users;
+at least three willing pilot users; observed completion of a bounded workflow
+with measurable improvement over their baseline; and explicit supplier
+interest plus reusable data rights before marketplace implementation.
+These thresholds are provisional discovery criteria, not milestone acceptance
+criteria. Revisit strategy after evidence; keep the active roadmap unchanged
+until a deliberate product decision.
 
 ## Strategic priorities
 
