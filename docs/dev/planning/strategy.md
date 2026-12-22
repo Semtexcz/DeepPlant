@@ -122,7 +122,7 @@ them.
 | 6 | **Standards-based interoperability** (e.g. DEXPI) | Protects the user's data and eases exchange | Directional; only a narrow subset exists |
 | 7 | **AI-assisted engineering over the same model** | Potential future leverage | Long-term direction, not MVP |
 
-Deliberately **not** differentiators: being a full CAD replacement, a process
+For the first MVP, deliberately **not** differentiators: being a full CAD replacement, a process
 simulator, a COMOS/AVEVA replacement, or a cloud collaboration platform. DeepPlant
 complements rather than replaces existing engineering tools
 ([VISION.md](../../../VISION.md)).
