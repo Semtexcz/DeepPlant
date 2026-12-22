@@ -26,6 +26,20 @@ is encoded as graphics and documents instead of as explicit, machine-readable
 semantics. DeepPlant exists to fix that root cause, not to become one more tool
 that stores intent inside a drawing or a PDF.
 
+## Mission — Democratizing Industrial Engineering
+
+Professional process engineering should depend on engineering competence,
+not on the ability to afford expensive software licences. DeepPlant aims to
+lower the entry barrier for independent engineers, small engineering firms,
+technology startups and research teams, rather than requiring adoption by
+the largest EPC organizations first.
+
+The open, local-first semantic core is the foundation of this mission.
+Optional hosted services and a future ecosystem of independently supplied
+equipment models, engineering data and extensions may sustain and amplify
+that foundation. These are strategic directions, not current capabilities or
+commercial commitments. See [strategy](docs/dev/planning/strategy.md).
+
 ## Core Thesis
 
 > DeepPlant is a Git-native semantic engineering platform for process plants.
