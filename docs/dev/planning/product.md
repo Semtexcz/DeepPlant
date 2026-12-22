@@ -55,6 +55,15 @@ That destination is reached one small vertical slice at a time
 The diagram is conceptual, not a mandated architecture. What is actually
 implemented today is described under "Where DeepPlant Is Now".
 
+## Accessibility and ecosystem direction
+
+The broader mission is to make professional engineering accessible to
+independent engineers and small organizations. The local-first Engineering
+Editor MVP is the first test of that mission, not a complete engineering suite.
+Optional cloud services and supplier/data marketplaces are future hypotheses
+owned by [strategy.md](strategy.md); they are outside the current MVP and
+do not change its acceptance criteria.
+
 ## Problem
 
 Process plants are engineered through drawings and documents. The semantic
